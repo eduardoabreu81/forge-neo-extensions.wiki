@@ -16,7 +16,7 @@ In Forge Neo, all of them show up in **Extensions → Available** with a 🟢 be
 | ✨ [Upscale, Color & Finishing](Upscale-Color-and-Finishing) | Upscalers, color grading and photographic looks | 10 |
 | 🖼️ [Composition, Reference & Editing](Composition-Reference-and-Editing) | Regional prompts and layouts, character reference, relighting, image editors | 9 |
 | 🧩 [LoRA & Training](LoRA-and-Training) | LoRA pickers and mixers, block weights, LoRA training | 6 |
-| 🚀 [Model Engines](Model-Engines) | New models that Forge Neo doesn't run on its own yet | 6 |
+| 🚀 [Model Engines](Model-Engines) | New models that Forge Neo doesn't run on its own yet, and extras for Qwen-Image 2.1 and MOSS-Image | 6 |
 
 Want to see who makes them? **[👥 Creators](Creators)** lists the people behind these extensions and everything each of them made.
 
