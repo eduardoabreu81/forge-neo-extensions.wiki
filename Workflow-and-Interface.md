@@ -1,6 +1,6 @@
 # 🛠️ Workflow & Interface
 
-Save and switch setups, queue your generations, rearrange the interface and keep memory in check.
+Save and switch setups, queue your generations, rearrange and restyle the interface, and keep memory and speed in check.
 
 > 🟢 Every extension on this page runs on Forge Neo
 
@@ -33,14 +33,17 @@ Save and switch setups, queue your generations, rearrange the interface and keep
 | [Generation Layout](https://github.com/BulbulLeung/sd-generation-layout) | A more compact txt2img and img2img: prompts side by side, size controls on one row, aspect ratio lock, and wildcards and LoRAs colored in the prompt. | BulbulLeung |
 | [Split Extra Networks](https://github.com/BulbulLeung/forge-split-extra-networks) | Splits the Extra Networks tab. | BulbulLeung |
 | [Lobe Theme Redux](https://github.com/sca-285/sd-webui-lobe-theme-redux) | A modern, highly customizable theme. | sca-285 |
+| [Forge Neo Theme](https://github.com/eduardoabreu81/forge-neo-theme) | A modular theme: flat cards for Extra Networks, 7 accent colors or your own, and modules for dropdowns, scrollbars, tables and tag autocomplete that you switch on and off in Settings. Steps aside when Civitai Browser Neo styles the cards itself. | eduardoabreu81 |
 | [Smooth Progress](https://github.com/diamfang/sd-webui-smooth-progress) | A smoother progress bar, with options for how it looks. | diamfang |
 | [Folder Switcher](https://github.com/diamfang/sd-webui-folder-switcher) | A panel to pick the output folder quickly. | diamfang |
 | [Forge Notebook](https://github.com/sca-285/sd-forge-notebook) | Take notes inside Forge, in a floating window if you like. | sca-285 |
 
-## Memory & system
+## Memory, speed & system
 
 | Extension | What it does | Author |
 | --- | --- | --- |
 | [VRAM/RAM Cleaner](https://github.com/abzaloff/forge-neo-vram-ram-cleaner) | A small broom button in the top bar that frees VRAM and RAM. | abzaloff |
 | [Forge Neo Auto VRAM Purge](https://github.com/ukr8b3g-cmyk/sd-webui-forge-neo-auto-vram-purge) | Unloads the model when Forge Neo is idle, and waits while Generate Forever runs. | ukr8b3g-cmyk |
 | [Forge System Monitor](https://github.com/ukr8b3g-cmyk/Forge-System-Monitor) | A system monitor for Forge Neo and reForge. | ukr8b3g-cmyk |
+| [INT4 W4A8 for Forge Neo](https://github.com/eduardoabreu81/forge-neo-int4-w4a8) | Cleaner pictures from the INT4 ConvRot checkpoints made for 8 GB cards (Krea 2, MOSS-Image and others): same file and memory, with 8-bit working numbers instead of 4-bit ones. Forge Neo can do this by itself with the `--force-w4a8` launch option, for every INT4 checkpoint until the next restart; the extension stays for switching between the two ways in Settings, with no restart. | eduardoabreu81 |
+| [Turing FP16 for Forge Neo](https://github.com/eduardoabreu81/forge-neo-turing-fp16) | On cards without bfloat16 (RTX 20, GTX 16 and older), models that would fall back to float32, such as MOSS-Image and Qwen-Image, run in float16: MOSS-Image went from 33 to 16 seconds a picture on an RTX 2070. Forge Neo's `--fp16-unet` launch option puts every model in float16; the extension changes only that fallback and turns off in Settings, with no restart. | eduardoabreu81 |

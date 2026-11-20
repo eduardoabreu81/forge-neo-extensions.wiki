@@ -2,15 +2,15 @@
 
 **Browse by topic**
 
-- ✍️ [Prompting](Prompting)
 - 🛠️ [Workflow & Interface](Workflow-and-Interface)
+- ✍️ [Prompting](Prompting)
 - 🎲 [Sampling & Guidance](Sampling-and-Guidance)
 - 📦 [Models: Merge, Convert & Download](Models-Merge-Convert-and-Download)
+- 🚀 [Model Engines](Model-Engines)
 - 🎭 [Detailing, Inpainting & Faces](Detailing-Inpainting-and-Faces)
 - ✨ [Upscale, Color & Finishing](Upscale-Color-and-Finishing)
 - 🖼️ [Composition, Reference & Editing](Composition-Reference-and-Editing)
 - 🧩 [LoRA & Training](LoRA-and-Training)
-- 🚀 [Model Engines](Model-Engines)
 
 **People**
 

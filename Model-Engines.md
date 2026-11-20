@@ -1,6 +1,6 @@
 # 🚀 Model Engines
 
-New models that Forge Neo doesn't run on its own yet, and extras for two that it does. Each extension works with the checkpoint list, preset and Generate button you already know.
+New image, video and 3D models that Forge Neo doesn't run on its own yet, and extras for two that it does. Each extension works with the checkpoint list, preset and Generate button you already know.
 
 They need an up-to-date Forge Neo. On an older version they stay disabled and say so in the console, and Forge Neo keeps working as usual.
 
@@ -8,9 +8,14 @@ They need an up-to-date Forge Neo. On an older version they stay disabled and sa
 
 | Extension | What it does | Author |
 | --- | --- | --- |
+| [FLUX 3 Image for Forge Neo](https://github.com/eduardoabreu81/flux3-image-forge-neo) | Black Forest Labs' FLUX 3 Image Klein: text-to-image, editing with up to 10 reference pictures, and layouts and edits by boxes. INT8 files for 8 GB cards, NVFP4 for RTX 50. [Guide](https://github.com/eduardoabreu81/flux3-image-forge-neo/wiki) | eduardoabreu81 |
 | [FIBO 2 for Forge Neo](https://github.com/eduardoabreu81/fibo2-forge-neo) | Bria's FIBO 2.0 Dev and Edit Turbo: structured JSON captions, text rendering, edits in img2img and inpaint, INT8 and GGUF. | eduardoabreu81 |
 | [Iris-3B for Forge Neo](https://github.com/eduardoabreu81/iris-3b-forge-neo) | An image model that paints every pixel directly, with no VAE. [Guide](https://github.com/eduardoabreu81/iris-3b-forge-neo/wiki) | eduardoabreu81 |
+| [Iris-Z for Forge Neo](https://github.com/eduardoabreu81/iris-z-forge-neo) | One model, built on FLUX.2 [klein] 9B, that paints pictures, reads their depth and repaints a scene from a depth map. Uses the same text encoder and VAE as Klein 9B. | eduardoabreu81 |
+| [P-JiT 21K for Forge Neo](https://github.com/eduardoabreu81/pjit-21k-forge-neo) | Linum's small model that draws directly in pixels, with no VAE: about 30 seconds a picture on an 8 GB card. Experimental, and it can't write text. | eduardoabreu81 |
+| [LTX Video for Forge Neo](https://github.com/eduardoabreu81/ltx-video-forge-neo) | Videos with sound with LTX-2.5, LTX-2.3 and LTX-2: from text or from a first and last frame, with a two-stage mode that is sharper and faster. Work in progress. [Guide](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki) | eduardoabreu81 |
 | [MiniMax H3 for Forge Neo](https://github.com/eduardoabreu81/minimax-h3-forge-neo) | Videos with sound: describe the scene and its sounds, start from a first or last frame, add reference pictures, videos and sounds, or control the motion. Work in progress, and it runs on a 16 GB card with 32 GB of RAM. [Guide](https://github.com/eduardoabreu81/minimax-h3-forge-neo/wiki) | eduardoabreu81 |
+| [PAN 2 for Forge Neo](https://github.com/eduardoabreu81/pan2-forge-neo) | Videos of up to 20 seconds with PAN 2, the world model by MBZUAI, from text or from a first frame, with the structured scene descriptions it was trained on. A 29-billion-parameter model: plan for a large card and plenty of RAM. Work in progress. [Guide](https://github.com/eduardoabreu81/pan2-forge-neo/wiki) | eduardoabreu81 |
 | [Idol for Forge Neo](https://github.com/eduardoabreu81/idol-forge-neo) | Turns one picture into a 3D Gaussian splat, with Idol Turbo, `.ply`, `.spz` and `.glb` export and a 3D viewer. [Guide](https://github.com/eduardoabreu81/idol-forge-neo/wiki) | eduardoabreu81 |
 
 ## Extras for models Forge Neo already runs
@@ -20,7 +25,7 @@ Forge Neo runs **Qwen-Image 2.1** and **MOSS-Image** by itself, so you don't nee
 | Extension | What it adds to the built-in support | Author |
 | --- | --- | --- |
 | [Qwen-Image 2.1 for Forge Neo](https://github.com/eduardoabreu81/qwen2.1-forge-neo) | The Viggle Turbo and Qwen Base schedules, Remove VAE grid, a Transparent background checkbox, edits that really change a picture made with the same seed, faster fp16 generation and VAE decoding on cards without bf16 (RTX 20xx, GTX 16xx), and tiled VAE decoding that doesn't crash at the end. When Forge Neo loads the model, the extension leaves it to Forge Neo and keeps only these extras. [Guide](https://github.com/eduardoabreu81/qwen2.1-forge-neo/wiki) | eduardoabreu81 |
-| [MOSS-Image for Forge Neo](https://github.com/eduardoabreu81/moss-image-forge-neo) | A LoRA tagged inside a box of a layout acts only in that box, so two people in one picture can each get their own LoRA. This works with Forge Neo's built-in MOSS-Image too. The extension can also run the model itself, chosen in **Settings → MOSS-Image → Backend**, with its own reference settings for image editing. | eduardoabreu81 |
+| [MOSS-Image for Forge Neo](https://github.com/eduardoabreu81/moss-image-forge-neo) | Together with [Regional Boxes](Composition-Reference-and-Editing#regions--layout), a LoRA added to a box acts only in that box, so two people in one picture can each get their own LoRA. This needs both extensions, and works with Forge Neo's built-in MOSS-Image too. The extension can also run the model itself, chosen in **Settings → MOSS-Image → Backend**, with its own reference settings for image editing. | eduardoabreu81 |
 
 ---
 
