@@ -1,0 +1,33 @@
+# 🖼️ Composition, Reference & Editing
+
+Decide what goes where in the picture, keep a character from a reference, relight a subject, and edit images without leaving the WebUI.
+
+> 🟢 Every extension on this page runs on Forge Neo · *classic* = from the original A1111 index, verified on Forge Neo
+
+## Regions & layout
+
+| Extension | What it does | Author |
+| --- | --- | --- |
+| [Regional Prompter](https://github.com/hako-mikan/sd-webui-regional-prompter) · *classic* | A different prompt for each region of the image. | hako-mikan |
+| [Attention Couple](https://github.com/Haoming02/sd-forge-couple) | Regional prompts through Attention Couple. | Haoming02 |
+| [Regional Boxes](https://github.com/eduardoabreu81/sd-regional-boxes-neo) | Draw where things go and the boxes reach each model in the format it understands: coordinates for FLUX 3, marks on the picture for Qwen-Image 2.1, a JSON layout for MOSS-Image. | eduardoabreu81 |
+| [Composer Forge Neo](https://github.com/abzaloff/composer_forge_neo) | Builds a scene layout before img2img or inpaint. | abzaloff |
+
+## Reference & editing
+
+| Extension | What it does | Author |
+| --- | --- | --- |
+| [Anima Reference](https://github.com/eduardoabreu81/anima-reference-forge-neo) | Keeps a character from one picture and puts it in any scene you describe, on Anima, with ElectronGirl's Ref Adapter and AnticPan's Role Ref KV. | eduardoabreu81 |
+| [Krea 2 Edit V2](https://github.com/eduardoabreu81/krea2-edit-forge-neo) | Krea 2 Identity Edit V2 and General Edit V2 controls: reference boost, placement (aligned with the picture or beside it), fit and grounding. | eduardoabreu81 |
+| [IC-Light](https://github.com/Haoming02/sd-forge-ic-light) | Relights a subject with IC-Light. | Haoming02 |
+
+## Image editors in the WebUI
+
+| Extension | What it does | Author |
+| --- | --- | --- |
+| [Photopea Embed (ReForge / Neo)](https://github.com/sca-285/sd-webui-photopea-embed-ReForge-Neo) | A Photopea tab that sends pictures to and from the WebUI. A fork with fixes for Forge Neo and reForge. | sca-285 |
+| [Speech Bubble Comic Editor](https://github.com/ukr8b3g-cmyk/Speech-Bubble-Comic-Editor-for-Forge-Neo) | A local editor for pictures and comic pages: speech bubbles, vertical text, sound-effect stamps, cropping, retouching, monochrome, background removal and export. | ukr8b3g-cmyk |
+
+---
+
+**See also:** [Detailing, Inpainting & Faces](Detailing-Inpainting-and-Faces) for face swap and inpainting helpers.

@@ -1,0 +1,36 @@
+# 📦 Models: Merge, Convert & Download
+
+Merge checkpoints, change their precision, and find, download and organize models.
+
+> 🟢 Every extension on this page runs on Forge Neo · *classic* = from the original A1111 index, verified on Forge Neo
+
+## Merge & convert
+
+| Extension | What it does | Author |
+| --- | --- | --- |
+| [SuperMerger](https://github.com/hako-mikan/sd-webui-supermerger) · *classic* | Merge and try the result without saving it, XY merges, LoRA extraction and block weights. | hako-mikan |
+| [SuperMerger (ForgeNeo Anima)](https://github.com/kiygskr/sd-webui-supermerger-forgeneo-anima) | SuperMerger with Forge Neo and Anima support. | kiygskr |
+| [SuperMerger ForgeNeo Anima, aiai-r fork](https://github.com/aiai-r/sd-webui-supermerger-forgeneo-anima) | A fork of the one above. | aiai-r |
+| [Merge Studio](https://github.com/eduardoabreu81/sd-webui-merge-studio) | One tab to merge checkpoints, convert precision, bake LoRAs and VAEs, read metadata, save recipes and repair quantization metadata. Works on the quantized models Forge Neo loads (FP8, INT8, NVFP4, ConvRot), not only FP16 and BF16. [Guide](https://github.com/eduardoabreu81/sd-webui-merge-studio/wiki) | eduardoabreu81 |
+| [Runtime Merger Neo Anima](https://github.com/darkninjavn/sd-webui-runtime-merger-neo-Anima) | Preview a block-weighted merge before you save it. Anima models only. | darkninjavn |
+| [Forge Neo Converter](https://github.com/abzaloff/forge-neo-converter) | Converts diffusion models and text encoders between precision and quantization formats, right from the UI. | abzaloff |
+
+## Browse & download
+
+| Extension | What it does | Author |
+| --- | --- | --- |
+| [Civitai Browser Plus NEO](https://github.com/masterofobzene/sd-civitai-browser-plus-NEO) | Civitai inside the WebUI: download, delete, check for updates, list and tag installed models, faster multi-threaded downloads. | masterofobzene |
+| [Civitai Browser Neo](https://github.com/eduardoabreu81/sd-civitai-browser-neo) | Civitai Browser Plus rebuilt from the ground up for Forge Neo: automatic organization of downloads, a disk usage dashboard, creator management and the latest model families, such as FLUX and Wan. [Guide](https://github.com/eduardoabreu81/sd-civitai-browser-neo/wiki) | eduardoabreu81 |
+| [CivBrowser](https://github.com/SignalFlagZ/sd-webui-civbrowser) · *classic* | Search and download Civitai models in several tabs, save model information and send example settings to txt2img. | SignalFlagZ |
+| [SD Hub](https://github.com/gutris1/sd-hub) · *classic* | Download files from many sources one by one or in batch, upload to Hugging Face, and pack or unpack archives. | gutris1 |
+| [Models Info (Neo)](https://github.com/Squibeel/models-info) | Fetches previews, trigger words and base model tags for checkpoints and LoRAs, filters the cards by base model and sorts new LoRAs into subfolders. | Squibeel |
+
+## Online generation
+
+| Extension | What it does | Author |
+| --- | --- | --- |
+| [NAI API](https://github.com/Metachs/sdwebui-nai-api) | Generate with NovelAI from inside the WebUI: txt2img, img2img and inpainting. Needs a paid NovelAI account. | Metachs |
+
+---
+
+**See also:** [Model Engines](Model-Engines) for new models that Forge Neo doesn't run on its own yet.

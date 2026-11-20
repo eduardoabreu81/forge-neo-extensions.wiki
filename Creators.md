@@ -1,0 +1,111 @@
+# 👥 Creators
+
+The people behind the Forge Neo extensions in this index. Below are the creators with three or more extensions, in alphabetical order, with their work sorted by topic.
+
+## [abzaloff](https://github.com/abzaloff) · 16 extensions
+
+- **[✍️ Prompting](Prompting):** [Dynamic Prompts Neo](https://github.com/abzaloff/sd-dynamic-prompts) · [Small Translate](https://github.com/abzaloff/small-translate) · [Tagger Prompt](https://github.com/abzaloff/tagger_prompt) · [Mistral Prompt](https://github.com/abzaloff/mistral_prompt_extension)
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Aspect Ratio Helper (Neo)](https://github.com/abzaloff/forge-neo-aspect-ratio-helper) · [VRAM/RAM Cleaner](https://github.com/abzaloff/forge-neo-vram-ram-cleaner)
+- **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [Seed Variance Enhancer](https://github.com/abzaloff/sd-forge-sve) · [Krea2 Enhancer](https://github.com/abzaloff/forge-neo-krea2-enhancer)
+- **[📦 Models](Models-Merge-Convert-and-Download):** [Forge Neo Converter](https://github.com/abzaloff/forge-neo-converter)
+- **[🎭 Detailing & Faces](Detailing-Inpainting-and-Faces):** [ADetailer NeoForge](https://github.com/abzaloff/aadetailer-neoforge) · [ReActor (abzaloff)](https://github.com/abzaloff/sd-webui-reactor) · [Inpaint Support](https://github.com/abzaloff/forge-inpaint-support) · [Lama Cleaner Neo](https://github.com/abzaloff/forge-neo-lama-cleaner)
+- **[✨ Upscale & Color](Upscale-Color-and-Finishing):** [Forge Neo Colorizer](https://github.com/abzaloff/forge-neo-colorizer)
+- **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Composer Forge Neo](https://github.com/abzaloff/composer_forge_neo)
+- **[🧩 LoRA & Training](LoRA-and-Training):** [LoRA Quickpick](https://github.com/abzaloff/sd-webui-lora-quickpick)
+
+## [aoleg](https://github.com/aoleg) · 7 extensions
+
+- **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [Extra Schedulers (Neo)](https://github.com/aoleg/Neo_ExtraSchedulers) · [SPEED](https://github.com/aoleg/ComfyUI-SPEED) · [NegPiP (Krea 2)](https://github.com/aoleg/neo-krea2-negpip) · [Krea 2 Conditioning Control](https://github.com/aoleg/neo-krea2-conditioning) · [Krea2 NAG](https://github.com/aoleg/Neo-Krea2-NAG)
+- **[✨ Upscale & Color](Upscale-Color-and-Finishing):** [SeedVR2 (Neo)](https://github.com/aoleg/seedvr2-webui-neo-extension) · [Colorcraft](https://github.com/aoleg/ComfyUI-Colorcraft)
+
+## [bluelovers](https://github.com/bluelovers) · 3 extensions
+
+- **[✍️ Prompting](Prompting):** [PNGINFO Beautify](https://github.com/bluelovers/sd-webui-pnginfo-beautify)
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Config Presets (bluelovers)](https://github.com/bluelovers/Config-Presets) · [Agent Scheduler (bluelovers)](https://github.com/bluelovers/sd-webui-agent-scheduler)
+
+## [eduardoabreu81](https://github.com/eduardoabreu81) · 19 extensions
+
+- **[✍️ Prompting](Prompting):** [Prompt Studio Neo](https://github.com/eduardoabreu81/sd-webui-prompt-studio-neo) · [Prompt All In One NEO](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo) · [TagComplete Neo](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo) · [Wildcard Composer Neo](https://github.com/eduardoabreu81/sd-wildcard-composer-neo)
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [State Manager Neo](https://github.com/eduardoabreu81/sd-webui-state-manager-neo) · [Model Profiles](https://github.com/eduardoabreu81/sd-model-profiles-neo) · [Resolution Plus](https://github.com/eduardoabreu81/sd-resolution-plus-neo)
+- **[📦 Models](Models-Merge-Convert-and-Download):** [Merge Studio](https://github.com/eduardoabreu81/sd-webui-merge-studio) · [Civitai Browser Neo](https://github.com/eduardoabreu81/sd-civitai-browser-neo)
+- **[🎭 Detailing & Faces](Detailing-Inpainting-and-Faces):** [Visage](https://github.com/eduardoabreu81/visage-forge-neo)
+- **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Regional Boxes](https://github.com/eduardoabreu81/sd-regional-boxes-neo) · [Anima Reference](https://github.com/eduardoabreu81/anima-reference-forge-neo) · [Krea 2 Edit V2](https://github.com/eduardoabreu81/krea2-edit-forge-neo)
+- **[🚀 Model Engines](Model-Engines):** [Qwen-Image 2.1 for Forge Neo](https://github.com/eduardoabreu81/qwen2.1-forge-neo) · [MOSS-Image for Forge Neo](https://github.com/eduardoabreu81/moss-image-forge-neo) · [FIBO 2 for Forge Neo](https://github.com/eduardoabreu81/fibo2-forge-neo) · [Iris-3B for Forge Neo](https://github.com/eduardoabreu81/iris-3b-forge-neo) · [MiniMax H3 for Forge Neo](https://github.com/eduardoabreu81/minimax-h3-forge-neo) · [Idol for Forge Neo](https://github.com/eduardoabreu81/idol-forge-neo)
+
+## [hako-mikan](https://github.com/hako-mikan) · 5 extensions
+
+- **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [NegPiP](https://github.com/hako-mikan/sd-webui-negpip)
+- **[📦 Models](Models-Merge-Convert-and-Download):** [SuperMerger](https://github.com/hako-mikan/sd-webui-supermerger)
+- **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Regional Prompter](https://github.com/hako-mikan/sd-webui-regional-prompter)
+- **[🧩 LoRA & Training](LoRA-and-Training):** [LoRA Block Weight](https://github.com/hako-mikan/sd-webui-lora-block-weight) · [TrainTrain](https://github.com/hako-mikan/sd-webui-traintrain)
+
+## [Haoming02](https://github.com/Haoming02) · 6 extensions
+
+The developer of Forge Neo.
+
+- **[✍️ Prompting](Prompting):** [Prompt Format](https://github.com/Haoming02/sd-webui-prompt-format)
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Yapping](https://github.com/Haoming02/sd-webui-yapping)
+- **[🎭 Detailing & Faces](Detailing-Inpainting-and-Faces):** [ADetailer-Neo](https://github.com/Haoming02/ADetailer-Neo)
+- **[✨ Upscale & Color](Upscale-Color-and-Finishing):** [Vectorscope CC](https://github.com/Haoming02/sd-webui-vectorscope-cc)
+- **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Attention Couple](https://github.com/Haoming02/sd-forge-couple) · [IC-Light](https://github.com/Haoming02/sd-forge-ic-light)
+
+## [sca-285](https://github.com/sca-285) · 11 extensions
+
+- **[✍️ Prompting](Prompting):** [Prompt Vault](https://github.com/sca-285/sd-webui-prompt-vault)
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Lobe Theme Redux](https://github.com/sca-285/sd-webui-lobe-theme-redux) · [Forge Notebook](https://github.com/sca-285/sd-forge-notebook)
+- **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [Kitchen Samplers](https://github.com/sca-285/sd-kitchen-samplers) · [Steer CFG Attention Guidance](https://github.com/sca-285/sd-steer-cfg-attention-guidance)
+- **[🎭 Detailing & Faces](Detailing-Inpainting-and-Faces):** [Impact ADetailer Neo](https://github.com/sca-285/sd-Impact-ADetailer-Neo)
+- **[✨ Upscale & Color](Upscale-Color-and-Finishing):** [Digital Mastering](https://github.com/sca-285/sd-webui-digital-mastering) · [Optical Realism](https://github.com/sca-285/sd-forge-optical-realism) · [Auto Color Corrector](https://github.com/sca-285/sd-forge-auto-color-corrector)
+- **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Photopea Embed (ReForge / Neo)](https://github.com/sca-285/sd-webui-photopea-embed-ReForge-Neo)
+- **[🧩 LoRA & Training](LoRA-and-Training):** [LoRA Mixer](https://github.com/sca-285/sd-forge-neo-LORA-mixer)
+
+## [seti9585](https://github.com/seti9585) · 3 extensions
+
+- **[✍️ Prompting](Prompting):** [TIPO PNGInfo Restore](https://github.com/seti9585/sd-webui-TIPO-PNGInfo-Restore)
+- **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [TDE Sampler](https://github.com/seti9585/sd-webui-tde-sampler) · [RK Sampler](https://github.com/seti9585/sd-webui-rk-sampler)
+
+## [ukr8b3g-cmyk](https://github.com/ukr8b3g-cmyk) · 8 extensions
+
+- **[✍️ Prompting](Prompting):** [TagComplete Neo Multi-CSV](https://github.com/ukr8b3g-cmyk/TagComplete-Neo-Multi-CSV) · [Prompt Effect Forge Neo](https://github.com/ukr8b3g-cmyk/Prompt-Effect-Forge-Neo) · [Background Prompter](https://github.com/ukr8b3g-cmyk/Background-Prompter) · [Style Order Manager](https://github.com/ukr8b3g-cmyk/Style-Order-Manager)
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Forge Neo Resolution Presets](https://github.com/ukr8b3g-cmyk/Forge-Neo-Resolution-Presets) · [Forge Neo Auto VRAM Purge](https://github.com/ukr8b3g-cmyk/sd-webui-forge-neo-auto-vram-purge) · [Forge System Monitor](https://github.com/ukr8b3g-cmyk/Forge-System-Monitor)
+- **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Speech Bubble Comic Editor](https://github.com/ukr8b3g-cmyk/Speech-Bubble-Comic-Editor-for-Forge-Neo)
+
+## [zeydsama](https://github.com/zeydsama) · 4 extensions
+
+- **[✍️ Prompting](Prompting):** [Prompt Save (Forge)](https://github.com/zeydsama/sd-forge-prompt-save)
+- **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [RES4LYF (Forge)](https://github.com/zeydsama/sd-forge-res4lyf) · [Beta57](https://github.com/zeydsama/sd-forge-beta57)
+- **[✨ Upscale & Color](Upscale-Color-and-Finishing):** [DLSS5](https://github.com/zeydsama/sd-forge-dlss5)
+
+## Everyone else
+
+Thank you to everyone else who made or ported an extension for Forge Neo:
+
+- [aiai-r](https://github.com/aiai-r): [SuperMerger ForgeNeo Anima, aiai-r fork](https://github.com/aiai-r/sd-webui-supermerger-forgeneo-anima)
+- [Amadeus-AI](https://github.com/Amadeus-AI): [img2img-hires-fix](https://github.com/Amadeus-AI/img2img-hires-fix)
+- [AMGarkin](https://github.com/AMGarkin): [Prompt Refiner](https://github.com/AMGarkin/sd-webui-prompt-refiner) · [Florence-2 (Neo)](https://github.com/AMGarkin/sd-webui-florence-2-neo)
+- [Anzhc](https://github.com/Anzhc): [ADetailer Reforge](https://github.com/Anzhc/aadetailer-reforge)
+- [BulbulLeung](https://github.com/BulbulLeung): [Generation Layout](https://github.com/BulbulLeung/sd-generation-layout) · [Split Extra Networks](https://github.com/BulbulLeung/forge-split-extra-networks)
+- [cataclisma](https://github.com/cataclisma): [Agent Scheduler Neo](https://github.com/cataclisma/sd-webui-agent-scheduler-neo)
+- [cheald](https://github.com/cheald): [LoRA Control](https://github.com/cheald/sd-webui-loractl)
+- [Coyote-A](https://github.com/Coyote-A): [Ultimate SD Upscale](https://github.com/Coyote-A/ultimate-upscale-for-automatic1111)
+- [darkninjavn](https://github.com/darkninjavn): [Runtime Merger Neo Anima](https://github.com/darkninjavn/sd-webui-runtime-merger-neo-Anima)
+- [diamfang](https://github.com/diamfang): [Smooth Progress](https://github.com/diamfang/sd-webui-smooth-progress) · [Folder Switcher](https://github.com/diamfang/sd-webui-folder-switcher)
+- [Extraltodeus](https://github.com/Extraltodeus): [Test my prompt!](https://github.com/Extraltodeus/test_my_prompt)
+- [flyfront](https://github.com/flyfront): [NegPiP (Krea 2 / MOSS-Image)](https://github.com/flyfront/sd-forge-negpip)
+- [gutris1](https://github.com/gutris1): [SD Hub](https://github.com/gutris1/sd-hub)
+- [hirorohi03](https://github.com/hirorohi03): [WD 1.4 Tagger (Neo)](https://github.com/hirorohi03/stable-diffusion-webui-wd14-tagger) · [Repeat Generate 4NEO](https://github.com/hirorohi03/repeat-generate-4NEO)
+- [kainatquaderee](https://github.com/kainatquaderee): [ReActor NSFW Freedom](https://github.com/kainatquaderee/sd-webui-reactor-Nsfw_freedom)
+- [kiygskr](https://github.com/kiygskr): [SuperMerger (ForgeNeo Anima)](https://github.com/kiygskr/sd-webui-supermerger-forgeneo-anima) · [LoRA Block Weight (ForgeNeo Anima)](https://github.com/kiygskr/sd-webui-lora-block-weight-forgeneo-anima)
+- [masterofobzene](https://github.com/masterofobzene): [Preset Manager Neo](https://github.com/masterofobzene/preset-manager-neo) · [Civitai Browser Plus NEO](https://github.com/masterofobzene/sd-civitai-browser-plus-NEO)
+- [Metachs](https://github.com/Metachs): [NAI API](https://github.com/Metachs/sdwebui-nai-api)
+- [muerrilla](https://github.com/muerrilla): [Detail Daemon](https://github.com/muerrilla/sd-webui-detail-daemon)
+- [ototadana](https://github.com/ototadana): [Face Editor](https://github.com/ototadana/sd-face-editor)
+- [sdprompts](https://github.com/sdprompts): [xCloneCleaner](https://github.com/sdprompts/xCloneCleaner)
+- [SignalFlagZ](https://github.com/SignalFlagZ): [CivBrowser](https://github.com/SignalFlagZ/sd-webui-civbrowser)
+- [Squibeel](https://github.com/Squibeel): [Models Info (Neo)](https://github.com/Squibeel/models-info)
+- [txt2bear](https://github.com/txt2bear): [Master Presets](https://github.com/txt2bear/master-presets-forge-neo)
+- [xXIlRizzoXx](https://github.com/xXIlRizzoXx): [ADetailer Ultimate](https://github.com/xXIlRizzoXx/adetailer-ultimate)
+
+---
+
+Made an extension that runs on Forge Neo? [Open an issue](https://github.com/eduardoabreu81/forge-neo-extensions/issues) with the repository link and it joins the index.
