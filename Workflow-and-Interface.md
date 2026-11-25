@@ -34,6 +34,7 @@ Save and switch setups, queue your generations, rearrange and restyle the interf
 | [Split Extra Networks](https://github.com/BulbulLeung/forge-split-extra-networks) | Splits the Extra Networks tab. | BulbulLeung |
 | [Lobe Theme Redux](https://github.com/sca-285/sd-webui-lobe-theme-redux) | A modern, highly customizable theme. | sca-285 |
 | [Forge Neo Theme](https://github.com/eduardoabreu81/forge-neo-theme) | A modular theme: flat cards for Extra Networks, 7 accent colors or your own, and modules for dropdowns, scrollbars, tables and tag autocomplete that you switch on and off in Settings. Steps aside when Civitai Browser Neo styles the cards itself. | eduardoabreu81 |
+| [Module Folders](https://github.com/eduardoabreu81/sd-module-folders-neo) | Groups the VAE / Text Encoder dropdown: VAEs first, then text encoders, each ordered by folder, with VAE or TE in front of every name. Only the labels and the order change, so presets and loading work as before. | eduardoabreu81 |
 | [Smooth Progress](https://github.com/diamfang/sd-webui-smooth-progress) | A smoother progress bar, with options for how it looks. | diamfang |
 | [Folder Switcher](https://github.com/diamfang/sd-webui-folder-switcher) | A panel to pick the output folder quickly. | diamfang |
 | [Forge Notebook](https://github.com/sca-285/sd-forge-notebook) | Take notes inside Forge, in a floating window if you like. | sca-285 |
