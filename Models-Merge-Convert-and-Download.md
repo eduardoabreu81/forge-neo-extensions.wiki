@@ -14,6 +14,7 @@ Merge checkpoints, change their precision, and find, download and organize model
 | [Merge Studio](https://github.com/eduardoabreu81/sd-webui-merge-studio) | One tab to merge checkpoints, convert precision, bake LoRAs and VAEs, read metadata, save recipes and repair quantization metadata. Works on the quantized models Forge Neo loads (FP8, INT8, NVFP4, ConvRot), not only FP16 and BF16. [Guide](https://github.com/eduardoabreu81/sd-webui-merge-studio/wiki) | eduardoabreu81 |
 | [Runtime Merger Neo Anima](https://github.com/darkninjavn/sd-webui-runtime-merger-neo-Anima) | Preview a block-weighted merge before you save it. Anima models only. | darkninjavn |
 | [Forge Neo Converter](https://github.com/abzaloff/forge-neo-converter) | Converts diffusion models and text encoders between precision and quantization formats, right from the UI. | abzaloff |
+| [Forge Neo Model Converter](https://github.com/AMGarkin/sd-webui-forge-neo-model-converter) | Shrinks diffusion models and text encoders to FP8, INT8, INT8 or INT4 ConvRot, W4A8, W6A8, NVFP4 or MXFP8, from a local file or straight from a Hugging Face repository. Balanced and Thorough modes spend extra time on scale search and learned rounding for better 4-bit results. [Guide](https://github.com/AMGarkin/sd-webui-forge-neo-model-converter/blob/main/docs/USER_GUIDE.md) | AMGarkin |
 
 ## Browse & download
 

@@ -82,7 +82,7 @@ Thank you to everyone else who made or ported an extension for Forge Neo:
 
 - [aiai-r](https://github.com/aiai-r): [SuperMerger ForgeNeo Anima, aiai-r fork](https://github.com/aiai-r/sd-webui-supermerger-forgeneo-anima)
 - [Amadeus-AI](https://github.com/Amadeus-AI): [img2img-hires-fix](https://github.com/Amadeus-AI/img2img-hires-fix)
-- [AMGarkin](https://github.com/AMGarkin): [Prompt Refiner](https://github.com/AMGarkin/sd-webui-prompt-refiner) · [Florence-2 (Neo)](https://github.com/AMGarkin/sd-webui-florence-2-neo)
+- [AMGarkin](https://github.com/AMGarkin): [Prompt Refiner](https://github.com/AMGarkin/sd-webui-prompt-refiner) · [Florence-2 (Neo)](https://github.com/AMGarkin/sd-webui-florence-2-neo) · [Forge Neo Model Converter](https://github.com/AMGarkin/sd-webui-forge-neo-model-converter)
 - [Anzhc](https://github.com/Anzhc): [ADetailer Reforge](https://github.com/Anzhc/aadetailer-reforge)
 - [BulbulLeung](https://github.com/BulbulLeung): [Generation Layout](https://github.com/BulbulLeung/sd-generation-layout) · [Split Extra Networks](https://github.com/BulbulLeung/forge-split-extra-networks)
 - [cataclisma](https://github.com/cataclisma): [Agent Scheduler Neo](https://github.com/cataclisma/sd-webui-agent-scheduler-neo)
