@@ -8,8 +8,8 @@ In Forge Neo, all of them show up in **Extensions → Available** with a 🟢 be
 
 | Topic | What you'll find | Extensions |
 | --- | --- | :---: |
-| 🛠️ [Workflow & Interface](Workflow-and-Interface) | Presets and sizes, generation queue, interface and themes, memory and speed | 25 |
-| ✍️ [Prompting](Prompting) | Prompt editors, autocomplete, prompt libraries, wildcards, translation, and picture-to-prompt | 22 |
+| 🛠️ [Workflow & Interface](Workflow-and-Interface) | Presets and sizes, generation queue, interface and themes, memory and speed | 26 |
+| ✍️ [Prompting](Prompting) | Prompt editors, autocomplete, prompt libraries, wildcards, translation, and picture-to-prompt | 26 |
 | 🎲 [Sampling & Guidance](Sampling-and-Guidance) | Extra samplers and schedulers, guidance methods, Krea 2 tools | 16 |
 | 📦 [Models: Merge, Convert & Download](Models-Merge-Convert-and-Download) | Checkpoint merging, precision conversion, Civitai browsers and downloaders | 13 |
 | 🚀 [Model Engines](Model-Engines) | New image, video and 3D models that Forge Neo doesn't run on its own yet, and extras for Qwen-Image 2.1 and MOSS-Image | 11 |

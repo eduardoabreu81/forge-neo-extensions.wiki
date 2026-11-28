@@ -30,6 +30,7 @@ Write prompts faster, keep a library of them, add variety with wildcards, and tu
 | --- | --- | --- |
 | [Dynamic Prompts Neo](https://github.com/abzaloff/sd-dynamic-prompts) | A small template language for random prompts and wildcards, for Forge Neo. | abzaloff |
 | [Wildcard Composer Neo](https://github.com/eduardoabreu81/sd-wildcard-composer-neo) | Pick a category, then an item, and it writes the `__wildcard__` into your prompt, from a small accordion under Generation. Works with Dynamic Prompts, which turns the wildcards into words when you generate. | eduardoabreu81 |
+| [Guyanonymous' Prompt Studio](https://github.com/Guyanonymous-x/guyanonymous_prompt_studio_sdwebui_extension) | Wildcard templates with nesting, weights and reusable picks, resolved per image seed from a panel in txt2img and img2img, plus a tab with the full Prompt Studio app on your wildcard folders. Switches Dynamic Prompts off while its panel is on, so only one of them resolves the prompt. | Guyanonymous-x |
 | [xCloneCleaner](https://github.com/sdprompts/xCloneCleaner) | Fights the "same face" problem by adding random names, nationalities, hair styles and hair colors to your prompt. | sdprompts |
 | [Test my prompt!](https://github.com/Extraltodeus/test_my_prompt) · *classic* | Makes a series of images, each with one part of the prompt removed, so you see what every part does. | Extraltodeus |
 
@@ -47,6 +48,8 @@ Write prompts faster, keep a library of them, add variety with wildcards, and tu
 | [WD 1.4 Tagger (Neo)](https://github.com/hirorohi03/stable-diffusion-webui-wd14-tagger) | Reads a picture and suggests booru tags. A fork that runs on Forge Neo and Classic. | hirorohi03 |
 | [Florence-2 (Neo)](https://github.com/AMGarkin/sd-webui-florence-2-neo) | Describes a picture in natural language with Florence-2. | AMGarkin |
 | [Tagger Prompt](https://github.com/abzaloff/tagger_prompt) | Turns a picture into prompt tags. | abzaloff |
+| [Forge Neo Image Tagger](https://github.com/ukr8b3g-cmyk/Forge-Neo-Image-Tagger) | A tab that reads tags you can edit with WD or PixAI, writes captions with a local LM Studio model, and saves a text file for each image in a folder. English and Japanese interface. | ukr8b3g-cmyk |
+| [Image to Prompt](https://github.com/Guyanonymous-x/Guyanonymous-Forge-Neo-Image-to-Prompt) | Writes a prompt for a picture, a batch or a folder with the Qwen 3.5 9B text encoder of MOSS-Image, ranks several wordings against a picture, and lists what a prompt is missing. Needs about 13 GB of free VRAM. | Guyanonymous-x |
 | [Mistral Prompt](https://github.com/abzaloff/mistral_prompt_extension) | Writes a prompt from a picture with Mistral, Gemini, Groq or free OpenRouter models online, or with a local LM Studio model. | abzaloff |
 
 ## PNG Info
@@ -55,6 +58,7 @@ Write prompts faster, keep a library of them, add variety with wildcards, and tu
 | --- | --- | --- |
 | [TIPO PNGInfo Restore](https://github.com/seti9585/sd-webui-TIPO-PNGInfo-Restore) | Brings your prompt back correctly from PNG Info, even when TIPO rewrote it. | seti9585 |
 | [PNGINFO Beautify](https://github.com/bluelovers/sd-webui-pnginfo-beautify) · *classic* | A cleaner, easier to read PNG Info. Don't install it together with a Lobe theme. | bluelovers |
+| [Prompt Comment Inserter](https://github.com/Guyanonymous-x/Guyanonymous-sd-webui-and-Forge-Neo-Metadata-Prompt-Comment-Inserter) | Adds your own `#` comment lines, such as a credit or a link, to the prompt saved in each image. It's added after generation, so it never changes the picture. | Guyanonymous-x |
 
 ---
 

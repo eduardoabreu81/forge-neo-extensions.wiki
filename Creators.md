@@ -32,6 +32,11 @@ The people behind the Forge Neo extensions in this index. Below are the creators
 - **[🎭 Detailing & Faces](Detailing-Inpainting-and-Faces):** [Visage](https://github.com/eduardoabreu81/visage-forge-neo)
 - **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Regional Boxes](https://github.com/eduardoabreu81/sd-regional-boxes-neo) · [Anima Reference](https://github.com/eduardoabreu81/anima-reference-forge-neo) · [Krea 2 Edit V2](https://github.com/eduardoabreu81/krea2-edit-forge-neo)
 
+## [Guyanonymous-x](https://github.com/Guyanonymous-x) · 4 extensions
+
+- **[✍️ Prompting](Prompting):** [Guyanonymous' Prompt Studio](https://github.com/Guyanonymous-x/guyanonymous_prompt_studio_sdwebui_extension) · [Image to Prompt](https://github.com/Guyanonymous-x/Guyanonymous-Forge-Neo-Image-to-Prompt) · [Prompt Comment Inserter](https://github.com/Guyanonymous-x/Guyanonymous-sd-webui-and-Forge-Neo-Metadata-Prompt-Comment-Inserter)
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Prompt Under Preview](https://github.com/Guyanonymous-x/Guyanonymous_sd_webui_PromptPreview)
+
 ## [hako-mikan](https://github.com/hako-mikan) · 5 extensions
 
 - **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [NegPiP](https://github.com/hako-mikan/sd-webui-negpip)
@@ -64,9 +69,9 @@ The developer of Forge Neo.
 - **[✍️ Prompting](Prompting):** [TIPO PNGInfo Restore](https://github.com/seti9585/sd-webui-TIPO-PNGInfo-Restore)
 - **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [TDE Sampler](https://github.com/seti9585/sd-webui-tde-sampler) · [RK Sampler](https://github.com/seti9585/sd-webui-rk-sampler)
 
-## [ukr8b3g-cmyk](https://github.com/ukr8b3g-cmyk) · 8 extensions
+## [ukr8b3g-cmyk](https://github.com/ukr8b3g-cmyk) · 9 extensions
 
-- **[✍️ Prompting](Prompting):** [TagComplete Neo Multi-CSV](https://github.com/ukr8b3g-cmyk/TagComplete-Neo-Multi-CSV) · [Prompt Effect Forge Neo](https://github.com/ukr8b3g-cmyk/Prompt-Effect-Forge-Neo) · [Background Prompter](https://github.com/ukr8b3g-cmyk/Background-Prompter) · [Style Order Manager](https://github.com/ukr8b3g-cmyk/Style-Order-Manager)
+- **[✍️ Prompting](Prompting):** [TagComplete Neo Multi-CSV](https://github.com/ukr8b3g-cmyk/TagComplete-Neo-Multi-CSV) · [Prompt Effect Forge Neo](https://github.com/ukr8b3g-cmyk/Prompt-Effect-Forge-Neo) · [Background Prompter](https://github.com/ukr8b3g-cmyk/Background-Prompter) · [Style Order Manager](https://github.com/ukr8b3g-cmyk/Style-Order-Manager) · [Forge Neo Image Tagger](https://github.com/ukr8b3g-cmyk/Forge-Neo-Image-Tagger)
 - **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Forge Neo Resolution Presets](https://github.com/ukr8b3g-cmyk/Forge-Neo-Resolution-Presets) · [Forge Neo Auto VRAM Purge](https://github.com/ukr8b3g-cmyk/sd-webui-forge-neo-auto-vram-purge) · [Forge System Monitor](https://github.com/ukr8b3g-cmyk/Forge-System-Monitor)
 - **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Speech Bubble Comic Editor](https://github.com/ukr8b3g-cmyk/Speech-Bubble-Comic-Editor-for-Forge-Neo)
 
