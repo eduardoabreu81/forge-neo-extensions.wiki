@@ -23,6 +23,12 @@ The people behind the Forge Neo extensions in this index. Below are the creators
 - **[✍️ Prompting](Prompting):** [PNGINFO Beautify](https://github.com/bluelovers/sd-webui-pnginfo-beautify)
 - **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Config Presets (bluelovers)](https://github.com/bluelovers/Config-Presets) · [Agent Scheduler (bluelovers)](https://github.com/bluelovers/sd-webui-agent-scheduler)
 
+## [CjBloodZ](https://github.com/CjBloodZ) · 3 extensions
+
+- **[✍️ Prompting](Prompting):** [Creative Prompt Enhancer](https://github.com/CjBloodZ/sd-webui-creative-prompt-enhancer)
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Size-n-Side](https://github.com/CjBloodZ/sd-webui-aspect-ratio-size-n-side)
+- **[✨ Upscale & Color](Upscale-Color-and-Finishing):** [Kandinsky SR](https://github.com/CjBloodZ/sd-forge-kandinsky-sr)
+
 ## [eduardoabreu81](https://github.com/eduardoabreu81) · 28 extensions
 
 - **[✍️ Prompting](Prompting):** [Prompt Studio Neo](https://github.com/eduardoabreu81/sd-webui-prompt-studio-neo) · [Prompt All In One NEO](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo) · [TagComplete Neo](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo) · [Wildcard Composer Neo](https://github.com/eduardoabreu81/sd-wildcard-composer-neo)
@@ -93,7 +99,6 @@ Thank you to everyone else who made or ported an extension for Forge Neo:
 - [BulbulLeung](https://github.com/BulbulLeung): [Generation Layout](https://github.com/BulbulLeung/sd-generation-layout) · [Split Extra Networks](https://github.com/BulbulLeung/forge-split-extra-networks)
 - [cataclisma](https://github.com/cataclisma): [Agent Scheduler Neo](https://github.com/cataclisma/sd-webui-agent-scheduler-neo)
 - [cheald](https://github.com/cheald): [LoRA Control](https://github.com/cheald/sd-webui-loractl)
-- [CjBloodZ](https://github.com/CjBloodZ): [Kandinsky SR](https://github.com/CjBloodZ/sd-forge-kandinsky-sr)
 - [Coyote-A](https://github.com/Coyote-A): [Ultimate SD Upscale](https://github.com/Coyote-A/ultimate-upscale-for-automatic1111)
 - [darkninjavn](https://github.com/darkninjavn): [Runtime Merger Neo Anima](https://github.com/darkninjavn/sd-webui-runtime-merger-neo-Anima)
 - [diamfang](https://github.com/diamfang): [Smooth Progress](https://github.com/diamfang/sd-webui-smooth-progress) · [Folder Switcher](https://github.com/diamfang/sd-webui-folder-switcher)

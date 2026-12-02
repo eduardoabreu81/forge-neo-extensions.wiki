@@ -17,6 +17,7 @@ Save and switch setups, queue your generations, rearrange and restyle the interf
 | [Resolution Plus](https://github.com/eduardoabreu81/sd-resolution-plus-neo) | Image sizes past 2048, with aspect ratio lock and megapixel tiers and presets side by side, without editing `ui-config.json`. | eduardoabreu81 |
 | [Forge Neo Resolution Presets](https://github.com/ukr8b3g-cmyk/Forge-Neo-Resolution-Presets) | Compact resolution presets for txt2img and img2img. | ukr8b3g-cmyk |
 | [Aspect Ratio Helper (Neo)](https://github.com/abzaloff/forge-neo-aspect-ratio-helper) | Keeps the aspect ratio while you change the size. | abzaloff |
+| [Size-n-Side](https://github.com/CjBloodZ/sd-webui-aspect-ratio-size-n-side) | One-click 1 to 5 MP presets in common ratios, snapped to multiples of 64. Set a target in megapixels and the ratio stays, with swap, undo, 10 saved presets and Match Image Ratio in img2img. | CjBloodZ |
 
 ## Queue & repeat
 
