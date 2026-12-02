@@ -24,6 +24,7 @@ Merge checkpoints, change their precision, and find, download and organize model
 | [Civitai Browser Neo](https://github.com/eduardoabreu81/sd-civitai-browser-neo) | Civitai Browser Plus rebuilt from the ground up for Forge Neo: automatic organization of downloads, a disk usage dashboard, creator management and the latest model families, such as FLUX and Wan. [Guide](https://github.com/eduardoabreu81/sd-civitai-browser-neo/wiki) | eduardoabreu81 |
 | [CivBrowser](https://github.com/SignalFlagZ/sd-webui-civbrowser) · *classic* | Search and download Civitai models in several tabs, save model information and send example settings to txt2img. | SignalFlagZ |
 | [SD Hub](https://github.com/gutris1/sd-hub) · *classic* | Download files from many sources one by one or in batch, upload to Hugging Face, and pack or unpack archives. | gutris1 |
+| [Civitai Model Info](https://github.com/ukr8b3g-cmyk/Forge-Neo-Civitai-Model-Info) | A Model Browser tab that searches Civitai, Hugging Face, CivArchive and OpenModelDB, and downloads a chosen version with its cover and a metadata file holding the trigger words and example generation data. A Model info button on local model cards shows the saved examples and copies or sends their prompts to txt2img and img2img. English and Japanese. | ukr8b3g-cmyk |
 | [Models Info (Neo)](https://github.com/Squibeel/models-info) | Fetches previews, trigger words and base model tags for checkpoints and LoRAs, filters the cards by base model and sorts new LoRAs into subfolders. | Squibeel |
 
 ## Online generation

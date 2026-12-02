@@ -69,11 +69,12 @@ The developer of Forge Neo.
 - **[✍️ Prompting](Prompting):** [TIPO PNGInfo Restore](https://github.com/seti9585/sd-webui-TIPO-PNGInfo-Restore)
 - **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [TDE Sampler](https://github.com/seti9585/sd-webui-tde-sampler) · [RK Sampler](https://github.com/seti9585/sd-webui-rk-sampler)
 
-## [ukr8b3g-cmyk](https://github.com/ukr8b3g-cmyk) · 9 extensions
+## [ukr8b3g-cmyk](https://github.com/ukr8b3g-cmyk) · 10 extensions
 
 - **[✍️ Prompting](Prompting):** [TagComplete Neo Multi-CSV](https://github.com/ukr8b3g-cmyk/TagComplete-Neo-Multi-CSV) · [Prompt Effect Forge Neo](https://github.com/ukr8b3g-cmyk/Prompt-Effect-Forge-Neo) · [Background Prompter](https://github.com/ukr8b3g-cmyk/Background-Prompter) · [Style Order Manager](https://github.com/ukr8b3g-cmyk/Style-Order-Manager) · [Forge Neo Image Tagger](https://github.com/ukr8b3g-cmyk/Forge-Neo-Image-Tagger)
 - **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Forge Neo Resolution Presets](https://github.com/ukr8b3g-cmyk/Forge-Neo-Resolution-Presets) · [Forge Neo Auto VRAM Purge](https://github.com/ukr8b3g-cmyk/sd-webui-forge-neo-auto-vram-purge) · [Forge System Monitor](https://github.com/ukr8b3g-cmyk/Forge-System-Monitor)
 - **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Speech Bubble Comic Editor](https://github.com/ukr8b3g-cmyk/Speech-Bubble-Comic-Editor-for-Forge-Neo)
+- **[📦 Models](Models-Merge-Convert-and-Download):** [Civitai Model Info](https://github.com/ukr8b3g-cmyk/Forge-Neo-Civitai-Model-Info)
 
 ## [zeydsama](https://github.com/zeydsama) · 4 extensions
 
