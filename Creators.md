@@ -93,6 +93,7 @@ Thank you to everyone else who made or ported an extension for Forge Neo:
 - [BulbulLeung](https://github.com/BulbulLeung): [Generation Layout](https://github.com/BulbulLeung/sd-generation-layout) · [Split Extra Networks](https://github.com/BulbulLeung/forge-split-extra-networks)
 - [cataclisma](https://github.com/cataclisma): [Agent Scheduler Neo](https://github.com/cataclisma/sd-webui-agent-scheduler-neo)
 - [cheald](https://github.com/cheald): [LoRA Control](https://github.com/cheald/sd-webui-loractl)
+- [CjBloodZ](https://github.com/CjBloodZ): [Kandinsky SR](https://github.com/CjBloodZ/sd-forge-kandinsky-sr)
 - [Coyote-A](https://github.com/Coyote-A): [Ultimate SD Upscale](https://github.com/Coyote-A/ultimate-upscale-for-automatic1111)
 - [darkninjavn](https://github.com/darkninjavn): [Runtime Merger Neo Anima](https://github.com/darkninjavn/sd-webui-runtime-merger-neo-Anima)
 - [diamfang](https://github.com/diamfang): [Smooth Progress](https://github.com/diamfang/sd-webui-smooth-progress) · [Folder Switcher](https://github.com/diamfang/sd-webui-folder-switcher)
