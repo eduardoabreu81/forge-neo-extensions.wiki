@@ -22,6 +22,7 @@ Write prompts faster, keep a library of them, add variety with wildcards, and tu
 | [Prompt Effect Forge Neo](https://github.com/ukr8b3g-cmyk/Prompt-Effect-Forge-Neo) | Browse and insert 176 visual effects with preview cards, Photo and Anime Style Boost, favorites and recent history. | ukr8b3g-cmyk |
 | [Background Prompter](https://github.com/ukr8b3g-cmyk/Background-Prompter) | Background presets with pictures: save favorites and insert them as tags or natural language from a side panel. | ukr8b3g-cmyk |
 | [Prompt Save (Forge)](https://github.com/zeydsama/sd-forge-prompt-save) | Save a prompt and insert it later from a card, the way you add a LoRA. | zeydsama |
+| [Character Finder](https://github.com/eduardoabreu81/sd-character-finder) | Browse 39,000 anime characters and 19,800 artist styles from Danbooru, e621 and AnimaDex, offline and with pictures, and send their tags to your prompt in one click. | eduardoabreu81 |
 | [Style Order Manager](https://github.com/ukr8b3g-cmyk/Style-Order-Manager) | Reorder your styles by dragging them, and search, edit, back up and restore `styles.csv`. | ukr8b3g-cmyk |
 
 ## Wildcards & variety
