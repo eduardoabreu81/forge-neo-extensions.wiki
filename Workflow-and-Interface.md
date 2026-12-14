@@ -41,6 +41,7 @@ Save and switch setups, queue your generations, rearrange and restyle the interf
 | [Smooth Progress](https://github.com/diamfang/sd-webui-smooth-progress) | A smoother progress bar, with options for how it looks. | diamfang |
 | [Folder Switcher](https://github.com/diamfang/sd-webui-folder-switcher) | A panel to pick the output folder quickly. | diamfang |
 | [Forge Notebook](https://github.com/sca-285/sd-forge-notebook) | Take notes inside Forge, in a floating window if you like. | sca-285 |
+| [Quicksettings Layout](https://github.com/ukr8b3g-cmyk/Quicksettings-Layout) | Drag the Quicksettings header and the extension panels of txt2img and img2img into the order you want, without resizing the native controls. The layout is kept in the browser. | ukr8b3g-cmyk |
 
 ## Memory, speed & system
 
