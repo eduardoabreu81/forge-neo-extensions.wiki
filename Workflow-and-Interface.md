@@ -25,6 +25,7 @@ Save and switch setups, queue your generations, rearrange and restyle the interf
 | --- | --- | --- |
 | [Agent Scheduler Neo](https://github.com/cataclisma/sd-webui-agent-scheduler-neo) | Queues your generations and runs them in the background. A fork adapted for Forge Neo. | cataclisma |
 | [Agent Scheduler (bluelovers)](https://github.com/bluelovers/sd-webui-agent-scheduler) | Queues txt2img and img2img jobs and runs them in the background, with history, bookmarks and prompt copy. A fork that supports both A1111 and Forge Neo. | bluelovers |
+| [Agent Scheduler (aoleg)](https://github.com/aoleg/sd-webui-agent-scheduler-neo) | Queues txt2img and img2img jobs, each with its own checkpoint, VAE and text encoder, and runs them one after another. Pause and resume, history, an option to unload the models when idle, and an Enqueue button in the Compact prompt layout too. | aoleg |
 | [Repeat Generate 4NEO](https://github.com/hirorohi03/repeat-generate-4NEO) | Fixes "Generate Forever" on Forge Neo. | hirorohi03 |
 
 ## Interface & layout

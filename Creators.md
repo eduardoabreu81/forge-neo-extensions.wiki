@@ -13,9 +13,10 @@ The people behind the Forge Neo extensions in this index. Below are the creators
 - **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Composer Forge Neo](https://github.com/abzaloff/composer_forge_neo)
 - **[🧩 LoRA & Training](LoRA-and-Training):** [LoRA Quickpick](https://github.com/abzaloff/sd-webui-lora-quickpick)
 
-## [aoleg](https://github.com/aoleg) · 7 extensions
+## [aoleg](https://github.com/aoleg) · 8 extensions
 
 - **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [Extra Schedulers (Neo)](https://github.com/aoleg/Neo_ExtraSchedulers) · [SPEED](https://github.com/aoleg/ComfyUI-SPEED) · [NegPiP (Krea 2)](https://github.com/aoleg/neo-krea2-negpip) · [Krea 2 Conditioning Control](https://github.com/aoleg/neo-krea2-conditioning) · [Krea2 NAG](https://github.com/aoleg/Neo-Krea2-NAG)
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Agent Scheduler (aoleg)](https://github.com/aoleg/sd-webui-agent-scheduler-neo)
 - **[✨ Upscale & Color](Upscale-Color-and-Finishing):** [SeedVR2 (Neo)](https://github.com/aoleg/seedvr2-webui-neo-extension) · [Colorcraft](https://github.com/aoleg/ComfyUI-Colorcraft)
 
 ## [bluelovers](https://github.com/bluelovers) · 3 extensions
