@@ -10,7 +10,7 @@ Decide what goes where in the picture, keep a character from a reference, religh
 | --- | --- | --- |
 | [Regional Prompter](https://github.com/hako-mikan/sd-webui-regional-prompter) · *classic* | A different prompt for each region of the image. | hako-mikan |
 | [Attention Couple](https://github.com/Haoming02/sd-forge-couple) | Regional prompts through Attention Couple. | Haoming02 |
-| [Regional Boxes](https://github.com/eduardoabreu81/sd-regional-boxes-neo) | Draw where things go and the boxes reach each model in the format it understands: coordinates for FLUX 3, marks on the picture for Qwen-Image 2.1, a JSON layout for MOSS-Image. With the MOSS-Image extension, a LoRA added to a box with **+ LoRA** acts only in that box. | eduardoabreu81 |
+| [Regional Boxes](https://github.com/eduardoabreu81/sd-regional-boxes-neo) | Draw where things go and the boxes reach each model in the format it understands: coordinates for FLUX 3, marks on the picture for Qwen-Image 2.1, a JSON layout for MOSS-Image, layers for Ming-Image and a JSON caption for Ideogram. For video, a timeline of the clip for PAN 2 and a timeline of shots for MiniMax H3. With the MOSS-Image extension, a LoRA added to a box with **+ LoRA** acts only in that box. | eduardoabreu81 |
 | [Pose 3D](https://github.com/eduardoabreu81/sd-pose-3d-neo) | Pose up to 4 figures in 3D and send them to ControlNet in one click: Anima's 3D pose model (downloaded on the first start), OpenPose, depth or a mask. The pose and the camera go into the prompt, one sentence per figure, so the model knows who does what. | eduardoabreu81 |
 | [Composer Forge Neo](https://github.com/abzaloff/composer_forge_neo) | Builds a scene layout before img2img or inpaint. | abzaloff |
 
