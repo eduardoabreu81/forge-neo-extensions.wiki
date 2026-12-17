@@ -39,9 +39,9 @@ The people behind the Forge Neo extensions in this index. Below are the creators
 - **[🎭 Detailing & Faces](Detailing-Inpainting-and-Faces):** [Visage](https://github.com/eduardoabreu81/visage-forge-neo)
 - **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Regional Boxes](https://github.com/eduardoabreu81/sd-regional-boxes-neo) · [Pose 3D](https://github.com/eduardoabreu81/sd-pose-3d-neo) · [Anima Reference](https://github.com/eduardoabreu81/anima-reference-forge-neo) · [Krea 2 Edit V2](https://github.com/eduardoabreu81/krea2-edit-forge-neo)
 
-## [Guyanonymous-x](https://github.com/Guyanonymous-x) · 4 extensions
+## [Guyanonymous-x](https://github.com/Guyanonymous-x) · 6 extensions
 
-- **[✍️ Prompting](Prompting):** [Guyanonymous' Prompt Studio](https://github.com/Guyanonymous-x/guyanonymous_prompt_studio_sdwebui_extension) · [Image to Prompt](https://github.com/Guyanonymous-x/Guyanonymous-Forge-Neo-Image-to-Prompt) · [Prompt Comment Inserter](https://github.com/Guyanonymous-x/Guyanonymous-sd-webui-and-Forge-Neo-Metadata-Prompt-Comment-Inserter)
+- **[✍️ Prompting](Prompting):** [Guyanonymous' Prompt Studio](https://github.com/Guyanonymous-x/guyanonymous_prompt_studio_sdwebui_extension) · [Guyanonymous' Drop and Create](https://github.com/Guyanonymous-x/guyanonymous_drop_and_create_sdwebui_extension) · [Prompts Between Lines](https://github.com/Guyanonymous-x/guyanonymous_prompts_between_lines_sdwebui_extension) · [Image to Prompt](https://github.com/Guyanonymous-x/Guyanonymous-Forge-Neo-Image-to-Prompt) · [Prompt Comment Inserter](https://github.com/Guyanonymous-x/Guyanonymous-sd-webui-and-Forge-Neo-Metadata-Prompt-Comment-Inserter)
 - **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Prompt Under Preview](https://github.com/Guyanonymous-x/Guyanonymous_sd_webui_PromptPreview)
 
 ## [hako-mikan](https://github.com/hako-mikan) · 5 extensions
