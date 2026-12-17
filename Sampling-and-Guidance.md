@@ -12,6 +12,7 @@ These add new entries to the **Sampling method** and **Schedule type** dropdowns
 | --- | --- | --- |
 | [Kitchen Samplers](https://github.com/sca-285/sd-kitchen-samplers) | Extra samplers and schedule types, each algorithm offered once. | sca-285 |
 | [Extra Schedulers (Neo)](https://github.com/aoleg/Neo_ExtraSchedulers) | A few extra samplers and schedulers. | aoleg |
+| [Samplers Plus](https://github.com/eduardoabreu81/sd-samplers-plus) | DDPM - Anima, a DDPM that also works on flow models like Anima, and DPM++ 2S a for SD 1.5 and SDXL. | eduardoabreu81 |
 | [RES4LYF (Forge)](https://github.com/zeydsama/sd-forge-res4lyf) | The RES4LYF samplers and scheduler, ported to Forge Neo. | zeydsama |
 | [Beta57](https://github.com/zeydsama/sd-forge-beta57) | The Beta57 scheduler on its own. | zeydsama |
 | [TDE Sampler](https://github.com/seti9585/sd-webui-tde-sampler) | An ODE sampler built on torchdiffeq. | seti9585 |
