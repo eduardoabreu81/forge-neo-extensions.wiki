@@ -62,6 +62,10 @@ The developer of Forge Neo.
 - **[✨ Upscale & Color](Upscale-Color-and-Finishing):** [Vectorscope CC](https://github.com/Haoming02/sd-webui-vectorscope-cc)
 - **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Attention Couple](https://github.com/Haoming02/sd-forge-couple) · [IC-Light](https://github.com/Haoming02/sd-forge-ic-light)
 
+## [no-yoshimatsu](https://github.com/no-yoshimatsu) · 3 extensions
+
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight) · [Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix) · [Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix)
+
 ## [sca-285](https://github.com/sca-285) · 11 extensions
 
 - **[✍️ Prompting](Prompting):** [Prompt Vault](https://github.com/sca-285/sd-webui-prompt-vault)
@@ -113,6 +117,7 @@ Thank you to everyone else who made or ported an extension for Forge Neo:
 - [masterofobzene](https://github.com/masterofobzene): [Preset Manager Neo](https://github.com/masterofobzene/preset-manager-neo) · [Civitai Browser Plus NEO](https://github.com/masterofobzene/sd-civitai-browser-plus-NEO)
 - [Metachs](https://github.com/Metachs): [NAI API](https://github.com/Metachs/sdwebui-nai-api)
 - [muerrilla](https://github.com/muerrilla): [Detail Daemon](https://github.com/muerrilla/sd-webui-detail-daemon)
+- [NeverStopGivingUp](https://github.com/NeverStopGivingUp): [Forge Wheel Presets](https://github.com/NeverStopGivingUp/forge-wheel-presets)
 - [ototadana](https://github.com/ototadana): [Face Editor](https://github.com/ototadana/sd-face-editor)
 - [sdprompts](https://github.com/sdprompts): [xCloneCleaner](https://github.com/sdprompts/xCloneCleaner)
 - [SignalFlagZ](https://github.com/SignalFlagZ): [CivBrowser](https://github.com/SignalFlagZ/sd-webui-civbrowser)

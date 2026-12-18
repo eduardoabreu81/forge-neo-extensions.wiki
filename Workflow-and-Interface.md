@@ -18,6 +18,7 @@ Save and switch setups, queue your generations, rearrange and restyle the interf
 | [Forge Neo Resolution Presets](https://github.com/ukr8b3g-cmyk/Forge-Neo-Resolution-Presets) | Compact resolution presets for txt2img and img2img. | ukr8b3g-cmyk |
 | [Aspect Ratio Helper (Neo)](https://github.com/abzaloff/forge-neo-aspect-ratio-helper) | Keeps the aspect ratio while you change the size. | abzaloff |
 | [Size-n-Side](https://github.com/CjBloodZ/sd-webui-aspect-ratio-size-n-side) | One-click 1 to 5 MP presets in common ratios, snapped to multiples of 64. Set a target in megapixels and the ratio stays, with swap, undo, 10 saved presets and Match Image Ratio in img2img. | CjBloodZ |
+| [Forge Wheel Presets](https://github.com/NeverStopGivingUp/forge-wheel-presets) | Small buttons next to the size, sampling steps, denoising and mask blur / padding controls: click one to keep your own preset lists, or scroll the mouse wheel over it to cycle through them. Also on ADetailer, Loopback and Ultimate SD Upscale when they are installed. | NeverStopGivingUp |
 
 ## Queue & repeat
 
@@ -43,6 +44,9 @@ Save and switch setups, queue your generations, rearrange and restyle the interf
 | [Folder Switcher](https://github.com/diamfang/sd-webui-folder-switcher) | A panel to pick the output folder quickly. | diamfang |
 | [Forge Notebook](https://github.com/sca-285/sd-forge-notebook) | Take notes inside Forge, in a floating window if you like. | sca-285 |
 | [Quicksettings Layout](https://github.com/ukr8b3g-cmyk/Quicksettings-Layout) | Drag the Quicksettings header and the extension panels of txt2img and img2img into the order you want, without resizing the native controls. The layout is kept in the browser. | ukr8b3g-cmyk |
+| [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight) | Makes the selected main tab and the selected subtabs, such as the Extra Networks tabs, easier to see. | no-yoshimatsu |
+| [Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix) | For [Prompt All-in-One Neo](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo): keeps the toolbar buttons of the positive and negative prompts visible in narrow windows and when the prompt fields are collapsed. | no-yoshimatsu |
+| [Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix) | For [Prompt All-in-One Neo](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo): tags stay visible after you change their color, even when the browser storage is full, and closed color pickers no longer slow down scrolling. | no-yoshimatsu |
 
 ## Memory, speed & system
 
