@@ -62,6 +62,11 @@ The developer of Forge Neo.
 - **[✨ Upscale & Color](Upscale-Color-and-Finishing):** [Vectorscope CC](https://github.com/Haoming02/sd-webui-vectorscope-cc)
 - **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Attention Couple](https://github.com/Haoming02/sd-forge-couple) · [IC-Light](https://github.com/Haoming02/sd-forge-ic-light)
 
+## [masterofobzene](https://github.com/masterofobzene) · 3 extensions
+
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Preset Manager Neo](https://github.com/masterofobzene/preset-manager-neo) · [Notification Sound](https://github.com/masterofobzene/sd-forge-neo-notification-sound)
+- **[📦 Models](Models-Merge-Convert-and-Download):** [Civitai Browser Plus NEO](https://github.com/masterofobzene/sd-civitai-browser-plus-NEO)
+
 ## [no-yoshimatsu](https://github.com/no-yoshimatsu) · 3 extensions
 
 - **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight) · [Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix) · [Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix)
@@ -108,22 +113,21 @@ Thank you to everyone else who made or ported an extension for Forge Neo:
 - [Coyote-A](https://github.com/Coyote-A): [Ultimate SD Upscale](https://github.com/Coyote-A/ultimate-upscale-for-automatic1111)
 - [darkninjavn](https://github.com/darkninjavn): [Runtime Merger Neo Anima](https://github.com/darkninjavn/sd-webui-runtime-merger-neo-Anima)
 - [diamfang](https://github.com/diamfang): [Smooth Progress](https://github.com/diamfang/sd-webui-smooth-progress) · [Folder Switcher](https://github.com/diamfang/sd-webui-folder-switcher)
--- [dsw1357](https://github.com/dsw1357): [BSK Anima Camera Control](https://github.com/dsw1357/forge-neo-bsk-anima-camera-control)
- [Extraltodeus](https://github.com/Extraltodeus): [Test my prompt!](https://github.com/Extraltodeus/test_my_prompt)
+- [dsw1357](https://github.com/dsw1357): [BSK Anima Camera Control](https://github.com/dsw1357/forge-neo-bsk-anima-camera-control)
+- [Extraltodeus](https://github.com/Extraltodeus): [Test my prompt!](https://github.com/Extraltodeus/test_my_prompt)
 - [flyfront](https://github.com/flyfront): [NegPiP (Krea 2 / MOSS-Image)](https://github.com/flyfront/sd-forge-negpip)
 - [gutris1](https://github.com/gutris1): [SD Hub](https://github.com/gutris1/sd-hub)
 - [hirorohi03](https://github.com/hirorohi03): [WD 1.4 Tagger (Neo)](https://github.com/hirorohi03/stable-diffusion-webui-wd14-tagger) · [Repeat Generate 4NEO](https://github.com/hirorohi03/repeat-generate-4NEO)
 - [kainatquaderee](https://github.com/kainatquaderee): [ReActor NSFW Freedom](https://github.com/kainatquaderee/sd-webui-reactor-Nsfw_freedom)
 - [kiygskr](https://github.com/kiygskr): [SuperMerger (ForgeNeo Anima)](https://github.com/kiygskr/sd-webui-supermerger-forgeneo-anima) · [LoRA Block Weight (ForgeNeo Anima)](https://github.com/kiygskr/sd-webui-lora-block-weight-forgeneo-anima)
--- [LeonWGal](https://github.com/LeonWGal): [Anima Ref Adapter](https://github.com/LeonWGal/anima-ref-adapter-neo)
- [masterofobzene](https://github.com/masterofobzene): [Preset Manager Neo](https://github.com/masterofobzene/preset-manager-neo) · [Civitai Browser Plus NEO](https://github.com/masterofobzene/sd-civitai-browser-plus-NEO)
+- [LeonWGal](https://github.com/LeonWGal): [Anima Ref Adapter](https://github.com/LeonWGal/anima-ref-adapter-neo)
 - [Metachs](https://github.com/Metachs): [NAI API](https://github.com/Metachs/sdwebui-nai-api)
--- [mirabarukaso](https://github.com/mirabarukaso): [Kandinsky ImageSR FP16](https://github.com/mirabarukaso/forge-kandinsky-imagesr-fp16)
- [muerrilla](https://github.com/muerrilla): [Detail Daemon](https://github.com/muerrilla/sd-webui-detail-daemon)
+- [mirabarukaso](https://github.com/mirabarukaso): [Kandinsky ImageSR FP16](https://github.com/mirabarukaso/forge-kandinsky-imagesr-fp16) · [Forge Turing FP16 (mirabarukaso)](https://github.com/mirabarukaso/forge-turing-fp16)
+- [muerrilla](https://github.com/muerrilla): [Detail Daemon](https://github.com/muerrilla/sd-webui-detail-daemon)
 - [NeverStopGivingUp](https://github.com/NeverStopGivingUp): [Forge Wheel Presets](https://github.com/NeverStopGivingUp/forge-wheel-presets)
 - [ototadana](https://github.com/ototadana): [Face Editor](https://github.com/ototadana/sd-face-editor)
--- [pflky](https://github.com/pflky): [Nebula Theme](https://github.com/pflky/sd-webui-nebula-theme)
- [sdprompts](https://github.com/sdprompts): [xCloneCleaner](https://github.com/sdprompts/xCloneCleaner)
+- [pflky](https://github.com/pflky): [Nebula Theme](https://github.com/pflky/sd-webui-nebula-theme)
+- [sdprompts](https://github.com/sdprompts): [xCloneCleaner](https://github.com/sdprompts/xCloneCleaner)
 - [SignalFlagZ](https://github.com/SignalFlagZ): [CivBrowser](https://github.com/SignalFlagZ/sd-webui-civbrowser)
 - [Squibeel](https://github.com/Squibeel): [Models Info (Neo)](https://github.com/Squibeel/models-info)
 - [txt2bear](https://github.com/txt2bear): [Master Presets](https://github.com/txt2bear/master-presets-forge-neo)
