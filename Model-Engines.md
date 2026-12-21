@@ -1,6 +1,6 @@
 # 🚀 Model Engines
 
-New image, video and 3D models that Forge Neo doesn't run on its own yet, and extras for two that it does. Each extension works with the checkpoint list, preset and Generate button you already know.
+New image, video and 3D models that Forge Neo doesn't run on its own yet, extras for two that it does, and hosted models in the cloud. Each extension works with the checkpoint list, preset and Generate button you already know.
 
 They need an up-to-date Forge Neo. On an older version they stay disabled and say so in the console, and Forge Neo keeps working as usual.
 
@@ -20,6 +20,12 @@ They need an up-to-date Forge Neo. On an older version they stay disabled and sa
 | [MiniMax H3 for Forge Neo](https://github.com/eduardoabreu81/minimax-h3-forge-neo) | Videos with sound: describe the scene and its sounds, start from a first or last frame, add reference pictures, videos and sounds, control the motion, or redraw part of a video. Still images and edits too, with MiniMax-H3-Image and P-H3-Image. On reForge it adds what reForge's own H3 lacks. Work in progress, and it runs on a 16 GB card with 32 GB of RAM. [Guide](https://github.com/eduardoabreu81/minimax-h3-forge-neo/wiki) | eduardoabreu81 |
 | [PAN 2 for Forge Neo](https://github.com/eduardoabreu81/pan2-forge-neo) | Videos of up to 20 seconds with PAN 2, the world model by MBZUAI, from text or from a first frame, with the structured scene descriptions it was trained on. A 29-billion-parameter model: plan for a large card and plenty of RAM. Work in progress. [Guide](https://github.com/eduardoabreu81/pan2-forge-neo/wiki) | eduardoabreu81 |
 | [Idol for Forge Neo](https://github.com/eduardoabreu81/idol-forge-neo) | Turns one picture into a 3D Gaussian splat, with Idol Turbo, `.ply`, `.spz` and `.glb` export and a 3D viewer. Also runs on reForge, in a tab of its own. [Guide](https://github.com/eduardoabreu81/idol-forge-neo/wiki) | eduardoabreu81 |
+
+## Hosted models in the cloud
+
+| Extension | What it does | Author |
+| --- | --- | --- |
+| [Cloud API](https://github.com/eduardoabreu81/sd-cloud-api) | Generates in txt2img and img2img with hosted models instead of your GPU: fal, WaveSpeed, Replicate, OpenRouter, Google AI Studio, OpenAI, Civitai (community checkpoints and LoRAs, paid with Buzz) and NovelAI. Images and videos, a cost check before each run, keys in the system keychain. Needs your own key and credit with each provider. Also runs on reForge. [Guide](https://github.com/eduardoabreu81/sd-cloud-api/wiki) | eduardoabreu81 |
 
 ## Extras for models Forge Neo already runs
 
