@@ -11,6 +11,7 @@ Write prompts faster, keep a library of them, add variety with wildcards, and tu
 | [Prompt Studio Neo](https://github.com/eduardoabreu81/sd-webui-prompt-studio-neo) | An all-in-one prompt workstation: a tag-chip editor with translation, history, favorites and quality presets, plus Danbooru and e621 autocompletion that adds LoRA trigger words. Combines Prompt All In One NEO and TagComplete Neo, so you don't need those two with it. [Guide](https://github.com/eduardoabreu81/sd-webui-prompt-studio-neo/wiki) | eduardoabreu81 |
 | [Prompt All In One NEO](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo) | A friendlier prompt and negative prompt box: tags you can edit one by one, automatic translation, history and favorites. | eduardoabreu81 |
 | [TagComplete Neo](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo) | Booru-style tag autocompletion as you type. | eduardoabreu81 |
+| [Prompt Highlight](https://github.com/eduardoabreu81/sd-prompt-highlight) | Colors the prompt as you type: weights, LoRAs, wildcards, prompt editing, comments and unmatched brackets. Also built into TagComplete Neo and Prompt Studio Neo. | eduardoabreu81 |
 | [TagComplete Neo Multi-CSV](https://github.com/ukr8b3g-cmyk/TagComplete-Neo-Multi-CSV) | A fork of TagComplete Neo that reads several tag and translation lists at once, with natural-language suggestions and user presets. | ukr8b3g-cmyk |
 | [Prompt Format](https://github.com/Haoming02/sd-webui-prompt-format) · *classic* | Cleans up duplicated spaces and commas. | Haoming02 |
 
