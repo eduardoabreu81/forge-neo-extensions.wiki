@@ -46,6 +46,7 @@ Write prompts faster, keep a library of them, add variety with wildcards, and tu
 | [Prompt Refiner](https://github.com/AMGarkin/sd-webui-prompt-refiner) | Rewrites and expands your prompt with a text encoder you already have in Forge Neo. | AMGarkin |
 | [Creative Prompt Enhancer](https://github.com/CjBloodZ/sd-webui-creative-prompt-enhancer) | Turns a short idea, in English or Russian, into a detailed prompt with Phi-4 (14B, 4-bit, downloaded the first time you use it) or with the text encoder of a Krea 2, Qwen 2.1 or MOSS-Image preset. Can start the generation as soon as the prompt is ready. | CjBloodZ |
 | [Small Translate](https://github.com/abzaloff/small-translate) | Translates your prompt with one key press, or live as you type. Uses an online service. | abzaloff |
+| [Prompt Studio Local Deployment](https://github.com/CoolWind-NightRain/sd-webui-prompt-studio-local-deployment) | Offline translation for [Prompt Studio Neo](https://github.com/eduardoabreu81/sd-webui-prompt-studio-neo) and [Prompt All In One NEO](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo): adds models that run on your PC (OPUS-MT, NLLB-200, mBART-50, M2M-100, Hunyuan MT or your own GGUF) to their translation list. The models are downloaded from its own tab, from about 300 MB each. The interface is in Chinese. | CoolWind-NightRain |
 
 ## Picture to prompt
 

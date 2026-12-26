@@ -2,6 +2,11 @@
 
 The people behind the Forge Neo extensions in this index. Below are the creators with three or more extensions, in alphabetical order, with their work sorted by topic.
 
+## [a-l-e-x-d-s-9](https://github.com/a-l-e-x-d-s-9) · 4 extensions
+
+- **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Forge Neo Toolkit](https://github.com/a-l-e-x-d-s-9/forge-neo-toolkit) · [Metadata Replay](https://github.com/a-l-e-x-d-s-9/forge-metadata-replay) · [Agent Scheduler Neo (alexds9)](https://github.com/a-l-e-x-d-s-9/sd-webui-agent-scheduler-neo)
+- **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Forge Layout Editor](https://github.com/a-l-e-x-d-s-9/forge-layout-editor)
+
 ## [abzaloff](https://github.com/abzaloff) · 16 extensions
 
 - **[✍️ Prompting](Prompting):** [Dynamic Prompts Neo](https://github.com/abzaloff/sd-dynamic-prompts) · [Small Translate](https://github.com/abzaloff/small-translate) · [Tagger Prompt](https://github.com/abzaloff/tagger_prompt) · [Mistral Prompt](https://github.com/abzaloff/mistral_prompt_extension)
@@ -92,10 +97,11 @@ The developer of Forge Neo.
 - **[✍️ Prompting](Prompting):** [TIPO PNGInfo Restore](https://github.com/seti9585/sd-webui-TIPO-PNGInfo-Restore)
 - **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [TDE Sampler](https://github.com/seti9585/sd-webui-tde-sampler) · [RK Sampler](https://github.com/seti9585/sd-webui-rk-sampler)
 
-## [ukr8b3g-cmyk](https://github.com/ukr8b3g-cmyk) · 12 extensions
+## [ukr8b3g-cmyk](https://github.com/ukr8b3g-cmyk) · 13 extensions
 
 - **[✍️ Prompting](Prompting):** [TagComplete Neo Multi-CSV](https://github.com/ukr8b3g-cmyk/TagComplete-Neo-Multi-CSV) · [Prompt Effect Forge Neo](https://github.com/ukr8b3g-cmyk/Prompt-Effect-Forge-Neo) · [Background Prompter](https://github.com/ukr8b3g-cmyk/Background-Prompter) · [Style Order Manager](https://github.com/ukr8b3g-cmyk/Style-Order-Manager) · [Forge Neo Image Tagger](https://github.com/ukr8b3g-cmyk/Forge-Neo-Image-Tagger) · [Easy Prompt Selector Edit](https://github.com/ukr8b3g-cmyk/easy-prompt-selector-edit)
 - **[🛠️ Workflow & Interface](Workflow-and-Interface):** [Forge Neo Resolution Presets](https://github.com/ukr8b3g-cmyk/Forge-Neo-Resolution-Presets) · [Forge Neo Auto VRAM Purge](https://github.com/ukr8b3g-cmyk/sd-webui-forge-neo-auto-vram-purge) · [Forge System Monitor](https://github.com/ukr8b3g-cmyk/Forge-System-Monitor) · [Quicksettings Layout](https://github.com/ukr8b3g-cmyk/Quicksettings-Layout)
+- **[🎲 Sampling & Guidance](Sampling-and-Guidance):** [DAVE for Forge Neo](https://github.com/ukr8b3g-cmyk/sd-forge-neo-dave)
 - **[🖼️ Composition & Editing](Composition-Reference-and-Editing):** [Speech Bubble Comic Editor](https://github.com/ukr8b3g-cmyk/Speech-Bubble-Comic-Editor-for-Forge-Neo)
 - **[📦 Models](Models-Merge-Convert-and-Download):** [Civitai Model Info](https://github.com/ukr8b3g-cmyk/Forge-Neo-Civitai-Model-Info)
 
@@ -115,11 +121,13 @@ Thank you to everyone else who made or ported an extension for Forge Neo:
 - [BulbulLeung](https://github.com/BulbulLeung): [Generation Layout](https://github.com/BulbulLeung/sd-generation-layout) · [Split Extra Networks](https://github.com/BulbulLeung/forge-split-extra-networks)
 - [cataclisma](https://github.com/cataclisma): [Agent Scheduler Neo](https://github.com/cataclisma/sd-webui-agent-scheduler-neo)
 - [cheald](https://github.com/cheald): [LoRA Control](https://github.com/cheald/sd-webui-loractl)
+- [CoolWind-NightRain](https://github.com/CoolWind-NightRain): [Preset Model Matcher](https://github.com/CoolWind-NightRain/sd-webui-preset-model-matcher) · [Prompt Studio Local Deployment](https://github.com/CoolWind-NightRain/sd-webui-prompt-studio-local-deployment)
 - [Coyote-A](https://github.com/Coyote-A): [Ultimate SD Upscale](https://github.com/Coyote-A/ultimate-upscale-for-automatic1111)
 - [darkninjavn](https://github.com/darkninjavn): [Runtime Merger Neo Anima](https://github.com/darkninjavn/sd-webui-runtime-merger-neo-Anima)
 - [diamfang](https://github.com/diamfang): [Smooth Progress](https://github.com/diamfang/sd-webui-smooth-progress) · [Folder Switcher](https://github.com/diamfang/sd-webui-folder-switcher)
 - [dsw1357](https://github.com/dsw1357): [BSK Anima Camera Control](https://github.com/dsw1357/forge-neo-bsk-anima-camera-control)
 - [Extraltodeus](https://github.com/Extraltodeus): [Test my prompt!](https://github.com/Extraltodeus/test_my_prompt)
+- [Eyn-C](https://github.com/Eyn-C): [Llama Killer](https://github.com/Eyn-C/sd-forge-llama-killer)
 - [flyfront](https://github.com/flyfront): [NegPiP (Krea 2 / MOSS-Image)](https://github.com/flyfront/sd-forge-negpip)
 - [gutris1](https://github.com/gutris1): [SD Hub](https://github.com/gutris1/sd-hub)
 - [hirorohi03](https://github.com/hirorohi03): [WD 1.4 Tagger (Neo)](https://github.com/hirorohi03/stable-diffusion-webui-wd14-tagger) · [Repeat Generate 4NEO](https://github.com/hirorohi03/repeat-generate-4NEO)

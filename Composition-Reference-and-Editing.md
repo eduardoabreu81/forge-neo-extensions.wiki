@@ -14,6 +14,7 @@ Decide what goes where in the picture, keep a character from a reference, religh
 | [Pose 3D](https://github.com/eduardoabreu81/sd-pose-3d-neo) | Pose up to 4 figures in 3D and send them to ControlNet in one click: Anima's 3D pose model (downloaded on the first start), OpenPose, depth or a mask. The pose and the camera go into the prompt, one sentence per figure, so the model knows who does what. | eduardoabreu81 |
 | [BSK Anima Camera Control](https://github.com/dsw1357/forge-neo-bsk-anima-camera-control) | Move a camera around the subject on an orbit, in txt2img on Anima: direction, height, distance and tilt turn into camera tags and the BSK Anima Camera Control LoRA in the prompt. The LoRA is downloaded separately, and the README is in Korean. | dsw1357 |
 | [Composer Forge Neo](https://github.com/abzaloff/composer_forge_neo) | Builds a scene layout before img2img or inpaint. | abzaloff |
+| [Forge Layout Editor](https://github.com/a-l-e-x-d-s-9/forge-layout-editor) | A tab to draw regions for MOSS-Image, describe each subject and the exact text to write, and generate with your txt2img settings. The panels can be moved and resized. | a-l-e-x-d-s-9 |
 
 ## Reference & editing
 

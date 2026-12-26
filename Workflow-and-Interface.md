@@ -27,7 +27,9 @@ Save and switch setups, queue your generations, rearrange and restyle the interf
 | [Agent Scheduler Neo](https://github.com/cataclisma/sd-webui-agent-scheduler-neo) | Queues your generations and runs them in the background. A fork adapted for Forge Neo. | cataclisma |
 | [Agent Scheduler (bluelovers)](https://github.com/bluelovers/sd-webui-agent-scheduler) | Queues txt2img and img2img jobs and runs them in the background, with history, bookmarks and prompt copy. A fork that supports both A1111 and Forge Neo. | bluelovers |
 | [Agent Scheduler (aoleg)](https://github.com/aoleg/sd-webui-agent-scheduler-neo) | Queues txt2img and img2img jobs, each with its own checkpoint, VAE and text encoder, and runs them one after another. Pause and resume, history, an option to unload the models when idle, and an Enqueue button in the Compact prompt layout too. | aoleg |
+| [Agent Scheduler Neo (alexds9)](https://github.com/a-l-e-x-d-s-9/sd-webui-agent-scheduler-neo) | Queues txt2img and img2img jobs with a full snapshot of the settings, ControlNet and ADetailer included. Progress, previews and the number of waiting jobs show on the main tab, and finished pictures join the main gallery. A fork of cataclisma's port. Install only one Agent Scheduler. | a-l-e-x-d-s-9 |
 | [Repeat Generate 4NEO](https://github.com/hirorohi03/repeat-generate-4NEO) | Fixes "Generate Forever" on Forge Neo. | hirorohi03 |
+| [Metadata Replay](https://github.com/a-l-e-x-d-s-9/forge-metadata-replay) | A txt2img script that turns pictures you already made into a queue: drop them in and it generates again from their prompts and the settings you choose. Reorder, edit, pause, skip, and save the queue as JSON. | a-l-e-x-d-s-9 |
 
 ## Interface & layout
 
@@ -49,6 +51,8 @@ Save and switch setups, queue your generations, rearrange and restyle the interf
 | [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight) | Makes the selected main tab and the selected subtabs, such as the Extra Networks tabs, easier to see. | no-yoshimatsu |
 | [Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix) | For [Prompt All-in-One Neo](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo): keeps the toolbar buttons of the positive and negative prompts visible in narrow windows and when the prompt fields are collapsed. | no-yoshimatsu |
 | [Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix) | For [Prompt All-in-One Neo](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo): tags stay visible after you change their color, even when the browser storage is full, and closed color pickers no longer slow down scrolling. | no-yoshimatsu |
+| [Forge Neo Toolkit](https://github.com/a-l-e-x-d-s-9/forge-neo-toolkit) | Makes a grid from the current gallery with one button, only when you want it. Also an X/Y/Z plot with wrapped labels, themes and row numbers, next to the built-in one, and an img2img option that keeps the source aspect ratio. On PCs with two NVIDIA GPUs, it can run the Krea 2 and MOSS-Image text encoders on the second one. | a-l-e-x-d-s-9 |
+| [Preset Model Matcher](https://github.com/CoolWind-NightRain/sd-webui-preset-model-matcher) | Shows only the checkpoints, embeddings and ControlNet models that match the current UI Preset. It reads the file header, without loading the model. Models it can't identify are hidden by default, and a switch in Settings brings them back. The notices are in Chinese. | CoolWind-NightRain |
 
 ## Memory, speed & system
 

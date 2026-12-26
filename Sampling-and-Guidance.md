@@ -28,6 +28,7 @@ These add new entries to the **Sampling method** and **Schedule type** dropdowns
 | [Seed Variance Enhancer](https://github.com/abzaloff/sd-forge-sve) | More variety from seed to seed on distilled models. A fork of Haoming02's extension. | abzaloff |
 | [NegPiP](https://github.com/hako-mikan/sd-webui-negpip) · *classic* | Negative weights inside the prompt, stronger than a negative prompt. | hako-mikan |
 | [NegPiP (Krea 2 / MOSS-Image)](https://github.com/flyfront/sd-forge-negpip) | NegPiP and prompt weighting for Forge Neo, with Krea 2 and MOSS-Image support. SD1, SDXL and Anima still work. | flyfront |
+| [DAVE for Forge Neo](https://github.com/ukr8b3g-cmyk/sd-forge-neo-dave) | More varied framing and poses from seed to seed on Anima and MOSS-Image, by softening part of the model's features in the first steps. Four presets or your own strength, with X/Y/Z Plot support. Hands, text and clothing can change too. English and Japanese interface. | ukr8b3g-cmyk |
 
 ## Krea 2 tools
 
